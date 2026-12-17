@@ -50,7 +50,7 @@
 ---
 
 ## 🔗 Links Úteis
-* 🌐 **Demo Online:** [arthur-portifolio-taupe.vercel.app](https://arthur-portifolio-taupe.vercel.app)
+* 🌐 **Demo Online:** [arthurgabriel.dev](https://arthurgabriel.dev)
   > 💻 **Descrição:** site publicado na Vercel (build de produção do Next.js).
 
 ---
